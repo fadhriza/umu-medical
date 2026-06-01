@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umu Medical | Medical Learning Videos, Bimbingan KTI &amp; Skripsi</title>
+  <meta name="description" content="Umu Medical: Medical Learning Videos, Bimbingan KTI / Skripsi, Revisi Format &amp; Bahasa Inggris. Untuk Preklinik, KOAS, Dokter Umum, dan PPDS." />
+  <meta name="theme-color" content="#f1fffa" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Umu Medical — Medical Education Platform" />
+  <meta property="og:description" content="Medical Learning Videos | Bimbingan KTI / Skripsi | Revisi Format &amp; Bahasa Inggris" />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- RemixIcon -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="Umu Medical beranda">
+        <img src="assets/favicon.svg" alt="" width="38" height="38" />
+        <span>Umu Medical<small>Medical Education</small></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navigasi utama">
+        <a href="#about">Tentang</a>
+        <a href="#services">Layanan</a>
+        <a href="#kti">Bimbingan KTI</a>
+        <a href="#videos">Learning Videos</a>
+        <a href="#pricing">Harga</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a class="btn btn--primary" href="https://wa.me/628983678401" target="_blank" rel="noopener">
+          <i class="ri-whatsapp-line" aria-hidden="true"></i> Hubungi Kami
+        </a>
+      </div>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer">
+        <i class="ri-menu-3-line" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== MOBILE DRAWER ===================== -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__overlay" data-drawer-close></div>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu navigasi">
+      <div class="drawer__head">
+        <a class="brand" href="#top" data-drawer-close>
+          <img src="assets/favicon.svg" alt="" width="34" height="34" />
+          <span>Umu Medical</span>
+        </a>
+        <button class="drawer__close" id="drawerClose" aria-label="Tutup menu">
+          <i class="ri-close-line" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav class="drawer__links" aria-label="Navigasi mobile">
+        <a href="#about" data-drawer-close><i class="ri-information-line" aria-hidden="true"></i> Tentang Umu Medical</a>
+        <a href="#services" data-drawer-close><i class="ri-stethoscope-line" aria-hidden="true"></i> Layanan</a>
+        <a href="#kti" data-drawer-close><i class="ri-roadmap-line" aria-hidden="true"></i> Bimbingan KTI</a>
+        <a href="#revisi" data-drawer-close><i class="ri-edit-2-line" aria-hidden="true"></i> Revisi &amp; Publikasi</a>
+        <a href="#videos" data-drawer-close><i class="ri-play-circle-line" aria-hidden="true"></i> Learning Videos</a>
+        <a href="#pricing" data-drawer-close><i class="ri-price-tag-3-line" aria-hidden="true"></i> Harga</a>
+        <a href="#faq" data-drawer-close><i class="ri-question-line" aria-hidden="true"></i> FAQ</a>
+        <a href="#contact" data-drawer-close><i class="ri-customer-service-2-line" aria-hidden="true"></i> Kontak</a>
+      </nav>
+      <div class="drawer__cta">
+        <a class="btn btn--solid btn--block" href="https://wa.me/628983678401" target="_blank" rel="noopener">
+          <i class="ri-whatsapp-line" aria-hidden="true"></i> Chat WhatsApp
+        </a>
+        <a class="btn btn--ghost btn--block" href="https://bit.ly/umumedvid" target="_blank" rel="noopener">
+          <i class="ri-vidicon-line" aria-hidden="true"></i> Daftar Learning Videos
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== FLOATING WHATSAPP ===================== -->
+  <a class="fab" id="fab" href="https://wa.me/628983678401" target="_blank" rel="noopener" aria-label="Hubungi Umu Medical via WhatsApp">
+    <i class="ri-whatsapp-line" aria-hidden="true"></i>
+    <span class="fab__label">Chat Kami</span>
+  </a>
+
+  <span id="top"></span>
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <span class="hero__slogan">
+              <i class="ri-shield-check-line" aria-hidden="true"></i>
+              Umu Medical, yes! we are open
+            </span>
+            <h1 class="hero__title" id="hero-title" aria-label="Belajar kedokteran dan selesaikan KTI atau Skripsi dengan pendampingan yang terpercaya">
+              <span class="line" aria-hidden="true">Belajar kedokteran,</span>
+              <span class="line" aria-hidden="true">selesaikan <em class="serif-italic">KTI &amp; Skripsi</em></span>
+              <span class="line" aria-hidden="true">dengan pendampingan <em class="serif-italic">terpercaya.</em></span>
+            </h1>
+            <p class="hero__lead">
+              Medical Learning Videos, Bimbingan KTI / Skripsi, serta Revisi Format &amp;
+              Bahasa Inggris. Dirancang untuk membantu perjalanan akademik dari Preklinik,
+              KOAS, Dokter Umum, hingga PPDS.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="https://wa.me/628983678401" target="_blank" rel="noopener">
+                <i class="ri-whatsapp-line" aria-hidden="true"></i> Konsultasi Gratis
+              </a>
+              <a class="btn btn--ghost" href="#videos">
+                <i class="ri-play-circle-line" aria-hidden="true"></i> Lihat Learning Videos
+              </a>
+            </div>
+            <div class="hero__audience" aria-label="Audiens kami">
+              <span class="chip"><i class="ri-user-heart-line" aria-hidden="true"></i> Preklinik</span>
+              <span class="chip"><i class="ri-nurse-line" aria-hidden="true"></i> KOAS</span>
+              <span class="chip"><i class="ri-stethoscope-line" aria-hidden="true"></i> Dokter Umum</span>
+              <span class="chip"><i class="ri-graduation-cap-line" aria-hidden="true"></i> PPDS</span>
+            </div>
+          </div>
+
+          <div class="hero__media">
+            <div class="hero__media-main" data-parallax>
+              <img
+                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80"
+                alt="Sesi belajar dokter dan mahasiswa kedokteran" width="900" height="1125" fetchpriority="high" />
+            </div>
+            <div class="hero__float hero__float--1" data-float>
+              <i class="ri-vidicon-line" aria-hidden="true"></i>
+              <span>Learning Videos<small>Pembahasan per penyakit</small></span>
+            </div>
+            <div class="hero__float hero__float--2" data-float>
+              <i class="ri-medal-line" aria-hidden="true"></i>
+              <span>Garansi 3x Revisi<small>Format &amp; publikasi</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__gallery" data-reveal="left">
+            <figure data-parallax>
+              <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=500&q=80" alt="Ruang kelas kedokteran" width="500" height="500" loading="lazy" />
+            </figure>
+            <figure data-parallax>
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=500&q=80" alt="Mahasiswa belajar dengan laptop" width="500" height="500" loading="lazy" />
+            </figure>
+            <figure data-parallax>
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=500&q=80" alt="Dokter mentor membimbing" width="500" height="500" loading="lazy" />
+            </figure>
+            <figure data-parallax>
+              <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=500&q=80" alt="Dokumen penelitian dan riset" width="500" height="500" loading="lazy" />
+            </figure>
+          </div>
+
+          <div class="about__copy">
+            <span class="eyebrow"><i class="ri-heart-pulse-line" aria-hidden="true"></i> Tentang Kami</span>
+            <h2 id="about-title">Platform Edukasi Kedokteran yang Hangat &amp; Terpercaya</h2>
+            <p class="about__lead" data-reveal>
+              Umu Medical hadir untuk mendampingi mahasiswa dan tenaga kesehatan dalam belajar
+              serta menyelesaikan karya tulis ilmiah. Kami menggabungkan video pembelajaran
+              penyakit yang lengkap, bimbingan KTI / Skripsi yang sabar, dan layanan revisi
+              format serta Bahasa Inggris yang rapi dan profesional.
+            </p>
+            <p data-reveal>
+              Mulai dari pengajuan judul hingga seminar hasil, dari abstrak hingga naskah
+              publikasi, kami percaya setiap langkah akademik layak didampingi dengan jelas,
+              terarah, dan tanpa rasa cemas.
+            </p>
+            <div class="stats" aria-label="Statistik Umu Medical">
+              <div class="stat" data-reveal>
+                <div class="stat__num" data-count="500" data-suffix="+">0</div>
+                <p class="stat__label">Mahasiswa terbantu</p>
+              </div>
+              <div class="stat" data-reveal>
+                <div class="stat__num" data-count="120" data-suffix="+">0</div>
+                <p class="stat__label">Video pembahasan</p>
+              </div>
+              <div class="stat" data-reveal>
+                <div class="stat__num" data-count="98" data-suffix="%">0</div>
+                <p class="stat__label">Kepuasan klien</p>
+              </div>
+              <div class="stat" data-reveal>
+                <div class="stat__num" data-count="3" data-suffix="x">0</div>
+                <p class="stat__label">Garansi revisi</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES OVERVIEW ===================== -->
+    <section class="section section--soft" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i class="ri-stethoscope-line" aria-hidden="true"></i> Layanan Kami</span>
+          <h2 id="services-title">Pilih Pendampingan yang Tepat untuk Kamu</h2>
+          <p>Geser untuk menjelajahi layanan. Setiap layanan dirancang untuk kebutuhan akademik kedokteran yang berbeda.</p>
+        </div>
+
+        <div class="services__track" role="list">
+          <!-- 1: KTI Full Course -->
+          <article class="service-card" role="listitem" data-reveal>
+            <div class="service-card__media">
+              <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=80" alt="Konsultasi bimbingan skripsi penelitian" width="700" height="438" loading="lazy" />
+              <span class="status status--available service-card__status">Available</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon"><i class="ri-roadmap-line" aria-hidden="true"></i></span>
+              <h3>Bimbingan KTI Full Course</h3>
+              <span class="service-card__tagline">Dari pengajuan judul sampai seminar hasil</span>
+              <p>Pendampingan menyeluruh untuk mahasiswa kedokteran: pengajuan judul, proposal, revisi sempro, Bab 4-5, hingga persiapan semhas.</p>
+              <div class="service-card__foot">
+                <span class="price"><small>Mulai</small><strong>Rp 650.000</strong></span>
+                <a class="btn btn--primary btn--icon" href="#kti" aria-label="Lihat detail Bimbingan KTI"><i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2: Revisi Format -->
+          <article class="service-card" role="listitem" data-reveal>
+            <div class="service-card__media">
+              <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=700&q=80" alt="Revisi format laporan skripsi" width="700" height="438" loading="lazy" />
+              <span class="status status--available service-card__status">Available</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon"><i class="ri-file-text-line" aria-hidden="true"></i></span>
+              <h3>Revisi Format Skripsi / KTI</h3>
+              <span class="service-card__tagline">Rapikan format laporan dan naskah publikasi</span>
+              <p>Revisi format sesuai pedoman: margin, halaman, daftar isi, gambar, tabel, layouting, sitasi, dan daftar pustaka.</p>
+              <div class="service-card__foot">
+                <span class="price"><small>Mulai</small><strong>Rp 65.000</strong></span>
+                <a class="btn btn--primary btn--icon" href="#revisi" aria-label="Lihat detail Revisi Format"><i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3: Revisi Naskah Publikasi -->
+          <article class="service-card" role="listitem" data-reveal>
+            <div class="service-card__media">
+              <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=700&q=80" alt="Dukungan naskah publikasi medis" width="700" height="438" loading="lazy" />
+              <span class="status status--available service-card__status">Available</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon"><i class="ri-article-line" aria-hidden="true"></i></span>
+              <h3>Revisi Naskah Publikasi</h3>
+              <span class="service-card__tagline">Naskah lebih rapi dan siap submit</span>
+              <p>Screening abstrak Bahasa Indonesia &amp; Inggris by request, tanda baca, typo, dan konsistensi penulisan KTI / Skripsi.</p>
+              <div class="service-card__foot">
+                <span class="price"><small>Mulai</small><strong>Rp 65.000</strong></span>
+                <a class="btn btn--primary btn--icon" href="#revisi" aria-label="Lihat detail Revisi Naskah Publikasi"><i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4: Revisi Konten Bahasa Inggris -->
+          <article class="service-card" role="listitem" data-reveal>
+            <div class="service-card__media">
+              <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80" alt="Editing manuscript Bahasa Inggris akademik" width="700" height="438" loading="lazy" />
+              <span class="status status--available service-card__status">Available</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon"><i class="ri-translate-2" aria-hidden="true"></i></span>
+              <h3>Revisi Konten Bahasa Inggris</h3>
+              <span class="service-card__tagline">Academic English support for medical writing</span>
+              <p>Revisi konten Bahasa Inggris untuk abstrak, manuscript, naskah publikasi, dan dokumen akademik kedokteran.</p>
+              <div class="service-card__foot">
+                <span class="price"><small>Mulai</small><strong>Rp 65.000</strong></span>
+                <a class="btn btn--primary btn--icon" href="#revisi" aria-label="Lihat detail Revisi Bahasa Inggris"><i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5: Learning Videos -->
+          <article class="service-card" role="listitem" data-reveal>
+            <div class="service-card__media">
+              <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=700&q=80" alt="Video pembelajaran kedokteran online" width="700" height="438" loading="lazy" />
+              <span class="status status--available service-card__status">Available</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon"><i class="ri-vidicon-line" aria-hidden="true"></i></span>
+              <h3>UMU Medical Learning Videos</h3>
+              <span class="service-card__tagline">Learn diseases course with complete explanation</span>
+              <p>Video pembelajaran penyakit dengan pembahasan lengkap per topik. Belajar mandiri kapan saja, di mana saja.</p>
+              <div class="service-card__foot">
+                <span class="price"><small>Per video</small><strong>Rp 25.000</strong></span>
+                <a class="btn btn--primary btn--icon" href="#videos" aria-label="Lihat Learning Videos"><i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6: Free Trial -->
+          <article class="service-card" role="listitem" data-reveal>
+            <div class="service-card__media">
+              <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=700&q=80" alt="Free trial video pembelajaran Rheumatoid Arthritis" width="700" height="438" loading="lazy" />
+              <span class="status status--available service-card__status">Available</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon"><i class="ri-gift-line" aria-hidden="true"></i></span>
+              <h3>Free Trial: Rheumatoid Arthritis</h3>
+              <span class="service-card__tagline">Grab it fast</span>
+              <p>Video pembelajaran gratis untuk topik Rheumatoid Arthritis. Cocok untuk preklinik, KOAS, dokter umum, dan PPDS.</p>
+              <div class="service-card__foot">
+                <span class="price"><small>Harga</small><strong>Free Trial</strong></span>
+                <a class="btn btn--primary btn--icon" href="#trial" aria-label="Lihat Free Trial"><i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BIMBINGAN KTI ===================== -->
+    <section class="section" id="kti" aria-labelledby="kti-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i class="ri-roadmap-line" aria-hidden="true"></i> Bimbingan KTI Full Course</span>
+          <h2 id="kti-title">Roadmap dari Judul hingga Seminar Hasil</h2>
+          <p>Bimbingan unlimited, fleksibel, offline / online, untuk semua jenis penelitian.</p>
+        </div>
+
+        <div class="kti__layout">
+          <!-- Timeline roadmap -->
+          <div class="kti__panel" data-reveal="left">
+            <h3>Tahapan Bimbingan</h3>
+            <div class="timeline" data-timeline>
+              <span class="timeline__line" data-timeline-line aria-hidden="true"></span>
+              <div class="timeline__item" data-step>
+                <span class="timeline__dot">1</span>
+                <h4>Pengajuan Judul</h4>
+                <p>Diskusi dan validasi list judul yang sudah kamu miliki.</p>
+              </div>
+              <div class="timeline__item" data-step>
+                <span class="timeline__dot">2</span>
+                <h4>Penyusunan Proposal</h4>
+                <p>Menyusun Bab 1-3 dengan metodologi yang tepat dan terarah.</p>
+              </div>
+              <div class="timeline__item" data-step>
+                <span class="timeline__dot">3</span>
+                <h4>Revisi Sempro</h4>
+                <p>Persiapan dan perbaikan menuju seminar proposal.</p>
+              </div>
+              <div class="timeline__item" data-step>
+                <span class="timeline__dot">4</span>
+                <h4>Bimbingan Bab 4-5</h4>
+                <p>Pengolahan data, hasil penelitian, pembahasan, dan kesimpulan.</p>
+              </div>
+              <div class="timeline__item" data-step>
+                <span class="timeline__dot">5</span>
+                <h4>Persiapan Semhas</h4>
+                <p>Finalisasi laporan dan latihan menuju seminar hasil.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Detail + disclosures -->
+          <div data-reveal="right">
+            <div class="kti__panel">
+              <span class="status status--available">Available</span>
+              <h3 style="margin-top:0.75rem;">Bimbingan KTI Full Course</h3>
+              <p>Bimbingan KTI full course untuk mahasiswa kedokteran, mulai dari pengajuan judul, penyusunan proposal, revisi sempro, Bab 4-5, hingga persiapan semhas.</p>
+
+              <div class="kti__price-row">
+                <span class="price"><small>Investasi mulai</small><strong>Rp 650.000</strong></span>
+                <a class="btn btn--solid" href="https://wa.me/628983678401?text=Halo%20Umu%20Medical%2C%20saya%20ingin%20Bimbingan%20KTI%20Full%20Course" target="_blank" rel="noopener" style="margin-left:auto;">
+                  <i class="ri-whatsapp-line" aria-hidden="true"></i> Daftar Sekarang
+                </a>
+              </div>
+
+              <div class="disclosure is-open" data-disclosure>
+                <button class="disclosure__trigger" data-disclosure-trigger aria-expanded="true">
+                  <span><i class="ri-checkbox-circle-line" aria-hidden="true"></i> Persyaratan</span>
+                  <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+                </button>
+                <div class="disclosure__body" data-disclosure-body>
+                  <ul class="check-list">
+                    <li><i class="ri-check-line" aria-hidden="true"></i> Sudah mempunyai list judul</li>
+                    <li><i class="ri-check-line" aria-hidden="true"></i> Target sempro dan semhas</li>
+                    <li><i class="ri-check-line" aria-hidden="true"></i> Niat yang kuat</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="disclosure" data-disclosure>
+                <button class="disclosure__trigger" data-disclosure-trigger aria-expanded="false">
+                  <span><i class="ri-gift-line" aria-hidden="true"></i> Benefits</span>
+                  <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+                </button>
+                <div class="disclosure__body" data-disclosure-body hidden>
+                  <ul class="check-list">
+                    <li><i class="ri-check-line" aria-hidden="true"></i> Bimbingan unlimited</li>
+                    <li><i class="ri-check-line" aria-hidden="true"></i> Offline / online class</li>
+                    <li><i class="ri-check-line" aria-hidden="true"></i> Untuk semua jenis penelitian</li>
+                    <li><i class="ri-check-line" aria-hidden="true"></i> Bimbingan Bab 4-5</li>
+                    <li><i class="ri-check-line" aria-hidden="true"></i> Bimbingan revisi sempro</li>
+                    <li><i class="ri-check-line" aria-hidden="true"></i> Waktu fleksibel</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REVISI & PUBLIKASI ===================== -->
+    <section class="section section--tea" id="revisi" aria-labelledby="revisi-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i class="ri-edit-2-line" aria-hidden="true"></i> Revisi &amp; Naskah Publikasi</span>
+          <h2 id="revisi-title">Rapikan Format, Naskah, &amp; Bahasa Inggris</h2>
+          <p>Layanan revisi yang teliti dengan garansi hingga 3x revisi pada setiap pekerjaan.</p>
+        </div>
+
+        <div class="revisi__grid">
+          <!-- Service 2 -->
+          <article class="revisi-card" data-reveal>
+            <div class="revisi-card__head">
+              <span class="revisi-card__icon"><i class="ri-file-text-line" aria-hidden="true"></i></span>
+              <div>
+                <h3>Revisi Format Skripsi / KTI</h3>
+                <span class="revisi-card__tagline">Rapikan format laporan dan naskah publikasi</span>
+              </div>
+            </div>
+            <p>Revisi format laporan sesuai pedoman, termasuk margin, halaman, daftar isi, gambar, tabel, layouting, sitasi, dan daftar pustaka.</p>
+            <ul class="check-list">
+              <li><i class="ri-check-line" aria-hidden="true"></i> Edit format margin &amp; halaman</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Daftar isi, gambar, dan tabel</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Layouting dokumen &amp; tabel sesuai pedoman</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Revisi sitasi &amp; daftar pustaka</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Termasuk naskah publikasi</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Garansi hingga 3x revisi</li>
+            </ul>
+            <div class="revisi-card__foot">
+              <span class="price"><small>Mulai</small><strong>Rp 65.000</strong></span>
+              <a class="btn btn--primary" href="https://wa.me/628983678401?text=Halo%20Umu%20Medical%2C%20saya%20ingin%20Revisi%20Format%20Skripsi%20%2F%20KTI" target="_blank" rel="noopener"><i class="ri-whatsapp-line" aria-hidden="true"></i> Pesan</a>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="revisi-card" data-reveal>
+            <div class="revisi-card__head">
+              <span class="revisi-card__icon"><i class="ri-article-line" aria-hidden="true"></i></span>
+              <div>
+                <h3>Revisi Naskah Publikasi</h3>
+                <span class="revisi-card__tagline">Lebih rapi dan siap submit</span>
+              </div>
+            </div>
+            <p>Revisi naskah publikasi untuk KTI / Skripsi, termasuk screening abstrak Bahasa Indonesia dan Bahasa Inggris by request, tanda baca, typo, dan konsistensi penulisan.</p>
+            <ul class="check-list">
+              <li><i class="ri-check-line" aria-hidden="true"></i> Screening abstrak Bahasa Indonesia</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Screening abstrak Bahasa Inggris by request</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Screening tanda baca &amp; typo</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Perbaikan struktur bahasa</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Garansi hingga 3x revisi</li>
+            </ul>
+            <div class="revisi-card__foot">
+              <span class="price"><small>Mulai</small><strong>Rp 65.000</strong></span>
+              <a class="btn btn--primary" href="https://wa.me/628983678401?text=Halo%20Umu%20Medical%2C%20saya%20ingin%20Revisi%20Naskah%20Publikasi" target="_blank" rel="noopener"><i class="ri-whatsapp-line" aria-hidden="true"></i> Pesan</a>
+            </div>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="revisi-card" data-reveal>
+            <div class="revisi-card__head">
+              <span class="revisi-card__icon"><i class="ri-translate-2" aria-hidden="true"></i></span>
+              <div>
+                <h3>Revisi Konten Bahasa Inggris</h3>
+                <span class="revisi-card__tagline">Academic English support</span>
+              </div>
+            </div>
+            <p>Jasa revisi konten Bahasa Inggris untuk abstrak, manuscript, naskah publikasi, dan dokumen akademik kedokteran.</p>
+            <ul class="check-list">
+              <li><i class="ri-check-line" aria-hidden="true"></i> Abstrak &amp; manuscript</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Naskah publikasi</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Dokumen akademik kedokteran</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Perbaikan grammar &amp; struktur</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Gaya penulisan akademik</li>
+            </ul>
+            <div class="revisi-card__foot">
+              <span class="price"><small>Mulai</small><strong>Rp 65.000</strong></span>
+              <a class="btn btn--primary" href="https://wa.me/628983678401?text=Halo%20Umu%20Medical%2C%20saya%20ingin%20Revisi%20Konten%20Bahasa%20Inggris" target="_blank" rel="noopener"><i class="ri-whatsapp-line" aria-hidden="true"></i> Pesan</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Grid B gallery -->
+        <div class="gallery-b" data-reveal>
+          <figure data-parallax>
+            <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=800&q=80" alt="Medical video course" width="800" height="450" loading="lazy" />
+            <figcaption>Medical Video Course</figcaption>
+          </figure>
+          <figure data-parallax>
+            <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=500&q=80" alt="Diskusi klinis" width="500" height="375" loading="lazy" />
+            <figcaption>Clinical Discussion</figcaption>
+          </figure>
+          <figure data-parallax>
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=500&q=80" alt="Revisi skripsi" width="500" height="375" loading="lazy" />
+            <figcaption>Skripsi Revision</figcaption>
+          </figure>
+          <figure data-parallax>
+            <img src="https://images.unsplash.com/photo-1532153955177-f59af40d6472?auto=format&fit=crop&w=500&q=80" alt="Editing manuscript Bahasa Inggris" width="500" height="375" loading="lazy" />
+            <figcaption>English Manuscript</figcaption>
+          </figure>
+          <figure data-parallax>
+            <img src="https://images.unsplash.com/photo-1518152006812-edab29b069ac?auto=format&fit=crop&w=500&q=80" alt="Dukungan publikasi medis" width="500" height="375" loading="lazy" />
+            <figcaption>Publication Support</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LEARNING VIDEOS ===================== -->
+    <section class="section videos" id="videos" aria-labelledby="videos-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i class="ri-play-circle-line" aria-hidden="true"></i> UMU Medical Learning Videos</span>
+          <h2 id="videos-title">Learn Diseases Course with Complete Explanation</h2>
+          <p>Join us and take learning videos of diseases courses to achieve your learning dream. Setiap video berisi pembahasan lengkap per penyakit.</p>
+        </div>
+
+        <div class="videos__rail" role="list">
+          <article class="video-card" role="listitem" data-reveal>
+            <div class="video-card__media">
+              <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=700&q=80" alt="Video pembahasan kardiologi" width="700" height="394" loading="lazy" />
+              <span class="video-card__play"><i class="ri-play-fill" aria-hidden="true"></i></span>
+            </div>
+            <div class="video-card__body">
+              <span class="video-card__tag">Cardiology</span>
+              <h3>Heart Failure</h3>
+              <p>Patofisiologi, klasifikasi, dan tatalaksana lengkap.</p>
+            </div>
+          </article>
+
+          <article class="video-card" role="listitem" data-reveal>
+            <div class="video-card__media">
+              <img src="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=700&q=80" alt="Video pembahasan respirologi" width="700" height="394" loading="lazy" />
+              <span class="video-card__play"><i class="ri-play-fill" aria-hidden="true"></i></span>
+            </div>
+            <div class="video-card__body">
+              <span class="video-card__tag">Respirology</span>
+              <h3>Pneumonia</h3>
+              <p>Diagnosis, derajat keparahan, dan terapi antibiotik.</p>
+            </div>
+          </article>
+
+          <article class="video-card" role="listitem" data-reveal>
+            <div class="video-card__media">
+              <img src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=700&q=80" alt="Video pembahasan endokrin" width="700" height="394" loading="lazy" />
+              <span class="video-card__play"><i class="ri-play-fill" aria-hidden="true"></i></span>
+            </div>
+            <div class="video-card__body">
+              <span class="video-card__tag">Endocrine</span>
+              <h3>Diabetes Mellitus</h3>
+              <p>Tipe, kriteria diagnosis, dan manajemen komprehensif.</p>
+            </div>
+          </article>
+
+          <article class="video-card" role="listitem" data-reveal>
+            <div class="video-card__media">
+              <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=700&q=80" alt="Video pembahasan rheumatologi" width="700" height="394" loading="lazy" />
+              <span class="video-card__play"><i class="ri-play-fill" aria-hidden="true"></i></span>
+            </div>
+            <div class="video-card__body">
+              <span class="video-card__tag">Rheumatology</span>
+              <h3>Rheumatoid Arthritis</h3>
+              <p>Tersedia versi Free Trial. Pembahasan terarah dan padat.</p>
+            </div>
+          </article>
+
+          <article class="video-card" role="listitem" data-reveal>
+            <div class="video-card__media">
+              <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=700&q=80" alt="Video pembahasan nefrologi" width="700" height="394" loading="lazy" />
+              <span class="video-card__play"><i class="ri-play-fill" aria-hidden="true"></i></span>
+            </div>
+            <div class="video-card__body">
+              <span class="video-card__tag">Nephrology</span>
+              <h3>Chronic Kidney Disease</h3>
+              <p>Stadium, komplikasi, dan prinsip penanganan.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="videos__cta">
+          <a class="btn btn--primary" href="https://bit.ly/umumedvid" target="_blank" rel="noopener">
+            <i class="ri-vidicon-line" aria-hidden="true"></i> Daftar di bit.ly/umumedvid
+          </a>
+          <p style="color:rgba(241,255,250,0.7); margin-top:0.75rem;">Hanya Rp 25.000 / video pembahasan</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FREE TRIAL ===================== -->
+    <section class="section" id="trial" aria-labelledby="trial-title">
+      <div class="container">
+        <div class="trial__card" data-reveal="scale">
+          <span class="trial__deco trial__deco--1" aria-hidden="true" data-float></span>
+          <span class="trial__deco trial__deco--2" aria-hidden="true" data-float></span>
+          <div class="trial__content">
+            <span class="trial__badge"><i class="ri-gift-line" aria-hidden="true"></i> Free Trial</span>
+            <h2 id="trial-title">Free Trial: Rheumatoid Arthritis Learning Video</h2>
+            <p>New free trial learning video untuk topik Rheumatoid Arthritis. Cocok untuk mahasiswa kedokteran, preklinik, KOAS, dokter umum, dan PPDS yang ingin belajar cepat dengan pembahasan terarah. Grab it fast.</p>
+            <a class="btn btn--ghost" id="trialCta" href="https://bit.ly/umumedvid" target="_blank" rel="noopener">
+              <i class="ri-play-circle-line" aria-hidden="true"></i> Tonton Gratis Sekarang
+            </a>
+          </div>
+          <div class="trial__media">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80" alt="Free trial video pembelajaran Rheumatoid Arthritis" width="600" height="450" loading="lazy" style="border-radius:18px; box-shadow:var(--shadow-lg);" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BENEFITS ===================== -->
+    <section class="section section--soft" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i class="ri-shield-star-line" aria-hidden="true"></i> Kenapa Umu Medical</span>
+          <h2 id="benefits-title">Pendampingan yang Membuat Kamu Tenang</h2>
+          <p>Kami fokus pada kejelasan, fleksibilitas, dan hasil akademik yang bisa kamu banggakan.</p>
+        </div>
+
+        <div class="benefits__grid">
+          <div class="benefit" data-reveal>
+            <i class="ri-infinity-line" aria-hidden="true"></i>
+            <h3>Bimbingan Unlimited</h3>
+            <p>Konsultasi sepuasnya selama proses bimbingan KTI berlangsung.</p>
+          </div>
+          <div class="benefit" data-reveal>
+            <i class="ri-time-line" aria-hidden="true"></i>
+            <h3>Waktu Fleksibel</h3>
+            <p>Atur jadwal sesuai ritmemu, kelas online maupun offline.</p>
+          </div>
+          <div class="benefit" data-reveal>
+            <i class="ri-shield-check-line" aria-hidden="true"></i>
+            <h3>Garansi 3x Revisi</h3>
+            <p>Setiap layanan revisi dijamin hingga tiga kali perbaikan.</p>
+          </div>
+          <div class="benefit" data-reveal>
+            <i class="ri-flask-line" aria-hidden="true"></i>
+            <h3>Semua Jenis Penelitian</h3>
+            <p>Mendampingi berbagai metode dan desain penelitian kedokteran.</p>
+          </div>
+          <div class="benefit" data-reveal>
+            <i class="ri-global-line" aria-hidden="true"></i>
+            <h3>Dukungan Bahasa Inggris</h3>
+            <p>Academic English untuk abstrak, manuscript, dan publikasi.</p>
+          </div>
+          <div class="benefit" data-reveal>
+            <i class="ri-team-line" aria-hidden="true"></i>
+            <h3>Untuk Semua Jenjang</h3>
+            <p>Preklinik, KOAS, Dokter Umum, hingga PPDS terlayani.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i class="ri-price-tag-3-line" aria-hidden="true"></i> Harga</span>
+          <h2 id="pricing-title">Investasi yang Ramah untuk Mahasiswa</h2>
+          <p>Harga transparan dengan kualitas pendampingan yang dapat diandalkan.</p>
+        </div>
+
+        <div class="pricing__grid">
+          <div class="plan" data-reveal>
+            <h3>Free Trial</h3>
+            <span class="status status--available">Available</span>
+            <div class="plan__price">Rp 0 <span>/ Rheumatoid Arthritis</span></div>
+            <ul class="check-list">
+              <li><i class="ri-check-line" aria-hidden="true"></i> Video Rheumatoid Arthritis</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Pembahasan terarah &amp; padat</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Cocok semua jenjang</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Tanpa biaya</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="https://bit.ly/umumedvid" target="_blank" rel="noopener"><i class="ri-play-circle-line" aria-hidden="true"></i> Tonton Gratis</a>
+          </div>
+
+          <div class="plan plan--featured" data-reveal>
+            <span class="plan__tag">Paling Direkomendasikan</span>
+            <h3>Bimbingan KTI Full Course</h3>
+            <span class="status status--available">Available</span>
+            <div class="plan__price">Rp 650.000 <span>/ full course</span></div>
+            <ul class="check-list">
+              <li><i class="ri-check-line" aria-hidden="true"></i> Judul sampai seminar hasil</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Bimbingan unlimited</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Bab 4-5 &amp; revisi sempro</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Online / offline, fleksibel</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Semua jenis penelitian</li>
+            </ul>
+            <a class="btn btn--solid btn--block" href="https://wa.me/628983678401?text=Halo%20Umu%20Medical%2C%20saya%20ingin%20Bimbingan%20KTI%20Full%20Course" target="_blank" rel="noopener"><i class="ri-whatsapp-line" aria-hidden="true"></i> Daftar Sekarang</a>
+          </div>
+
+          <div class="plan" data-reveal>
+            <h3>Revisi &amp; Learning Videos</h3>
+            <span class="status status--available">Available</span>
+            <div class="plan__price">Rp 25.000 <span>/ mulai dari</span></div>
+            <ul class="check-list">
+              <li><i class="ri-check-line" aria-hidden="true"></i> Learning Video Rp 25.000 / video</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Revisi format Rp 65.000</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Revisi naskah publikasi Rp 65.000</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Revisi Bahasa Inggris Rp 65.000</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> Garansi hingga 3x revisi</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="https://wa.me/628983678401" target="_blank" rel="noopener"><i class="ri-whatsapp-line" aria-hidden="true"></i> Tanya Detail</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== QUOTES ===================== -->
+    <section class="section section--tea" id="quotes" aria-labelledby="quotes-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i class="ri-double-quotes-l" aria-hidden="true"></i> Kata Mereka</span>
+          <h2 id="quotes-title">Cerita dari Perjalanan Akademik</h2>
+          <p>Semangat yang kami rawat bersama mahasiswa dan tenaga kesehatan.</p>
+        </div>
+
+        <div class="quotes__grid">
+          <figure class="quote" data-reveal>
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>Bimbingan KTI-nya sabar dan terarah. Dari bingung judul sampai semhas, semua jadi jelas.</p>
+            <figcaption class="quote__who">
+              <span class="quote__avatar" aria-hidden="true">AR</span>
+              <span><strong>Aisyah R.</strong><small>Mahasiswa Preklinik</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote" data-reveal>
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>Revisi formatnya rapi banget, sesuai pedoman kampus. Hemat waktu dan nggak stres lagi.</p>
+            <figcaption class="quote__who">
+              <span class="quote__avatar" aria-hidden="true">DP</span>
+              <span><strong>Dimas P.</strong><small>KOAS</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote" data-reveal>
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>Learning videos-nya lengkap per penyakit. Sangat membantu untuk review cepat sebelum ujian.</p>
+            <figcaption class="quote__who">
+              <span class="quote__avatar" aria-hidden="true">NF</span>
+              <span><strong>Nadia F.</strong><small>Dokter Umum</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote" data-reveal>
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>Revisi Bahasa Inggris untuk manuscript saya jadi jauh lebih natural dan siap submit.</p>
+            <figcaption class="quote__who">
+              <span class="quote__avatar" aria-hidden="true">BS</span>
+              <span><strong>Bayu S.</strong><small>PPDS</small></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i class="ri-customer-service-2-line" aria-hidden="true"></i> Kontak</span>
+          <h2 id="contact-title">Umu Medical, yes! we are open</h2>
+          <p>Punya pertanyaan tentang bimbingan, revisi, atau learning videos? Hubungi kami kapan saja.</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__cards">
+            <a class="contact-card" href="https://wa.me/628983678401" target="_blank" rel="noopener" data-reveal>
+              <i class="ri-whatsapp-line" aria-hidden="true"></i>
+              <span><small>WhatsApp</small><strong>+62 898-3678-401</strong></span>
+            </a>
+            <a class="contact-card" href="tel:+628983678401" data-reveal>
+              <i class="ri-phone-line" aria-hidden="true"></i>
+              <span><small>Telepon</small><strong>+62 898-3678-401</strong></span>
+            </a>
+            <a class="contact-card" href="mailto:hello@umumedical.id" data-reveal>
+              <i class="ri-mail-line" aria-hidden="true"></i>
+              <span><small>Email</small><strong>hello@umumedical.id</strong></span>
+            </a>
+            <div class="contact-card" data-reveal>
+              <i class="ri-map-pin-line" aria-hidden="true"></i>
+              <span><small>Alamat</small><strong>Indonesia &middot; Online &amp; Offline Class</strong></span>
+            </div>
+          </div>
+
+          <div class="contact__cta" data-reveal="right">
+            <h3>Siap memulai langkah berikutnya?</h3>
+            <p>Konsultasikan kebutuhan KTI, skripsi, revisi, atau learning videos kamu. Tim kami siap membantu dengan ramah dan profesional.</p>
+            <a class="btn btn--primary btn--block" id="ctaPulse" href="https://wa.me/628983678401?text=Halo%20Umu%20Medical%2C%20saya%20ingin%20konsultasi" target="_blank" rel="noopener">
+              <i class="ri-whatsapp-line" aria-hidden="true"></i> Chat WhatsApp Sekarang
+            </a>
+            <a class="btn btn--ghost btn--block" href="https://bit.ly/umumedvid" target="_blank" rel="noopener" style="margin-top:0.7rem;">
+              <i class="ri-vidicon-line" aria-hidden="true"></i> Daftar Learning Videos
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section section--soft" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i class="ri-question-line" aria-hidden="true"></i> FAQ</span>
+          <h2 id="faq-title">Pertanyaan yang Sering Diajukan</h2>
+          <p>Belum menemukan jawabannya? Tanyakan langsung lewat WhatsApp.</p>
+        </div>
+
+        <div class="faq">
+          <div class="faq__item" data-faq data-reveal>
+            <button class="faq__q" data-faq-trigger aria-expanded="false">
+              Apa saja syarat mengikuti Bimbingan KTI Full Course?
+              <i class="ri-add-line" aria-hidden="true"></i>
+            </button>
+            <div class="faq__a" data-faq-body>
+              <div class="faq__a-inner">Kamu sudah memiliki list judul, punya target sempro dan semhas, serta niat yang kuat. Selebihnya akan kami dampingi mulai dari pengajuan judul hingga persiapan seminar hasil.</div>
+            </div>
+          </div>
+
+          <div class="faq__item" data-faq data-reveal>
+            <button class="faq__q" data-faq-trigger aria-expanded="false">
+              Berapa biaya layanan revisi format dan naskah publikasi?
+              <i class="ri-add-line" aria-hidden="true"></i>
+            </button>
+            <div class="faq__a" data-faq-body>
+              <div class="faq__a-inner">Layanan revisi format Skripsi / KTI, revisi naskah publikasi, dan revisi konten Bahasa Inggris masing-masing mulai dari Rp 65.000, dengan garansi hingga 3x revisi.</div>
+            </div>
+          </div>
+
+          <div class="faq__item" data-faq data-reveal>
+            <button class="faq__q" data-faq-trigger aria-expanded="false">
+              Bagaimana cara mendaftar UMU Medical Learning Videos?
+              <i class="ri-add-line" aria-hidden="true"></i>
+            </button>
+            <div class="faq__a" data-faq-body>
+              <div class="faq__a-inner">Daftar melalui tautan bit.ly/umumedvid. Setiap video pembahasan penyakit tersedia mulai Rp 25.000 dengan penjelasan yang lengkap.</div>
+            </div>
+          </div>
+
+          <div class="faq__item" data-faq data-reveal>
+            <button class="faq__q" data-faq-trigger aria-expanded="false">
+              Apakah ada video pembelajaran yang bisa dicoba gratis?
+              <i class="ri-add-line" aria-hidden="true"></i>
+            </button>
+            <div class="faq__a" data-faq-body>
+              <div class="faq__a-inner">Ada. Tersedia Free Trial untuk topik Rheumatoid Arthritis. Cocok untuk preklinik, KOAS, dokter umum, dan PPDS yang ingin belajar cepat dengan pembahasan terarah.</div>
+            </div>
+          </div>
+
+          <div class="faq__item" data-faq data-reveal>
+            <button class="faq__q" data-faq-trigger aria-expanded="false">
+              Apakah kelas bimbingan tersedia online dan offline?
+              <i class="ri-add-line" aria-hidden="true"></i>
+            </button>
+            <div class="faq__a" data-faq-body>
+              <div class="faq__a-inner">Ya. Bimbingan KTI Full Course tersedia secara online maupun offline dengan waktu yang fleksibel, menyesuaikan kebutuhan dan jadwalmu.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a class="brand" href="#top">
+            <img src="assets/favicon.svg" alt="" width="38" height="38" />
+            <span>Umu Medical<small>Medical Education</small></span>
+          </a>
+          <p>Medical Learning Videos | Bimbingan KTI / Skripsi | Revisi Format &amp; Bahasa Inggris. Mendampingi Preklinik, KOAS, Dokter Umum, hingga PPDS.</p>
+          <div class="footer__social">
+            <a href="https://wa.me/628983678401" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ri-whatsapp-line" aria-hidden="true"></i></a>
+            <a href="https://bit.ly/umumedvid" target="_blank" rel="noopener" aria-label="Learning Videos"><i class="ri-vidicon-line" aria-hidden="true"></i></a>
+            <a href="mailto:hello@umumedical.id" aria-label="Email"><i class="ri-mail-line" aria-hidden="true"></i></a>
+            <a href="tel:+628983678401" aria-label="Telepon"><i class="ri-phone-line" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#kti">Bimbingan KTI Full Course</a></li>
+            <li><a href="#revisi">Revisi Format Skripsi / KTI</a></li>
+            <li><a href="#revisi">Revisi Naskah Publikasi</a></li>
+            <li><a href="#revisi">Revisi Bahasa Inggris</a></li>
+            <li><a href="#videos">Learning Videos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#services">Layanan</a></li>
+            <li><a href="#pricing">Harga</a></li>
+            <li><a href="#trial">Free Trial</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="https://wa.me/628983678401" target="_blank" rel="noopener">+62 898-3678-401</a></li>
+            <li><a href="mailto:hello@umumedical.id">hello@umumedical.id</a></li>
+            <li><a href="https://bit.ly/umumedvid" target="_blank" rel="noopener">bit.ly/umumedvid</a></li>
+            <li>Indonesia &middot; Online &amp; Offline</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; <span id="year">2026</span> Umu Medical. All rights reserved.</span>
+        <span>Built with care for medical education in Indonesia.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollToPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
