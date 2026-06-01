@@ -29,12 +29,18 @@
   /* Typography */
   --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system,
     "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --fs-hero: clamp(2.2rem, 6vw, 4.4rem);
-  --fs-h2: clamp(1.7rem, 4vw, 2.9rem);
-  --fs-h3: clamp(1.25rem, 2.6vw, 1.7rem);
-  --fs-lead: clamp(1rem, 2vw, 1.2rem);
-  --fs-body: 1rem;
+  --font-display: "Fraunces", "Georgia", "Times New Roman", serif;
+  --fs-hero: clamp(2.85rem, 7.5vw, 6rem);
+  --fs-h2: clamp(2rem, 5vw, 3.6rem);
+  --fs-h3: clamp(1.3rem, 2.6vw, 1.8rem);
+  --fs-lead: clamp(1.05rem, 1.6vw, 1.3rem);
+  --fs-body: 1.0625rem;
   --fs-small: 0.875rem;
+  /* Tracking / leading */
+  --track-tight: -0.03em;
+  --track-display: -0.025em;
+  --track-eyebrow: 0.22em;
+  --leading-display: 1.02;
 
   /* Radius */
   --r-sm: 12px;
@@ -89,10 +95,32 @@ h2,
 h3,
 h4 {
   margin: 0 0 0.5em;
-  line-height: 1.15;
+  line-height: var(--leading-display);
   color: var(--iron-grey);
-  font-weight: 800;
-  letter-spacing: -0.02em;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-optical-sizing: auto;
+  letter-spacing: var(--track-display);
+}
+
+h3,
+h4 {
+  line-height: 1.14;
+  letter-spacing: var(--track-tight);
+}
+
+/* Editorial italic accent for display headings */
+.serif-italic {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* Tabular figures for prices / stats */
+.price strong,
+.plan__price,
+.stat__num {
+  font-feature-settings: "tnum" 1, "lnum" 1;
 }
 
 p {
@@ -159,17 +187,18 @@ button {
 .eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  font-size: var(--fs-small);
+  gap: 0.55rem;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: var(--track-eyebrow);
   text-transform: uppercase;
   color: var(--fern);
   background: var(--white);
-  padding: 0.4rem 0.9rem;
+  padding: 0.45rem 1rem;
   border-radius: var(--r-pill);
   box-shadow: var(--shadow-sm);
-  margin-bottom: 1rem;
+  margin-bottom: 1.25rem;
 }
 
 .eyebrow i {
@@ -178,10 +207,14 @@ button {
 
 .section-head h2 {
   font-size: var(--fs-h2);
+  text-wrap: balance;
 }
 
 .section-head p {
   font-size: var(--fs-lead);
+  color: var(--ink-soft);
+  text-wrap: pretty;
+  margin-top: 0.85rem;
 }
 
 .sr-only {
@@ -589,24 +622,43 @@ button {
 
 .hero__title {
   font-size: var(--fs-hero);
-  margin-bottom: 1rem;
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  margin-bottom: 1.5rem;
+  text-wrap: balance;
 }
 
-.hero__title .accent {
+.hero__title .line {
+  display: block;
+}
+
+.hero__title .serif-italic {
   color: var(--fern);
+}
+
+/* Mask wrapper that SplitText (mask: "lines") generates */
+.hero__title .split-line {
+  display: block;
 }
 
 .hero__lead {
   font-size: var(--fs-lead);
-  max-width: 56ch;
-  margin-bottom: 1.25rem;
+  max-width: 52ch;
+  margin-bottom: 1.5rem;
+  color: var(--ink-soft);
+  text-wrap: pretty;
 }
 
 .hero__slogan {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.55rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
   font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
   color: var(--fern);
   background: var(--white);
   padding: 0.5rem 1rem;
@@ -1697,6 +1749,12 @@ button {
 .js-anim [data-reveal] {
   opacity: 0;
   transform: translateY(32px);
+}
+
+/* Hide editorial headings until SplitText line-mask reveal runs */
+.js-anim .hero__title,
+.js-anim .section-head h2 {
+  visibility: hidden;
 }
 
 .js-anim [data-reveal="left"] {

@@ -210,35 +210,47 @@
       // If reduced motion: just reveal everything, skip motion.
       if (c.reduce) {
         gsap.set("[data-reveal]", { autoAlpha: 1, x: 0, y: 0, scale: 1 });
+        gsap.set([".hero__title", ".section-head h2"], { autoAlpha: 1 });
         runCounters(true);
         return;
       }
 
-      /* ---- Hero entrance ---- */
-      var heroTl = gsap.timeline({ defaults: { ease: "power3.out" } });
+      /* ---- Hero entrance (editorial line-mask reveal) ---- */
+      var heroTl = gsap.timeline({ defaults: { ease: "power4.out" } });
       var heroTitle = document.querySelector(".hero__title");
       var split = null;
 
+      heroTl
+        .from(".hero__slogan", { y: 14, autoAlpha: 0, duration: 0.6 });
+
       if (window.SplitText && heroTitle) {
-        split = new SplitText(heroTitle, { type: "lines, words", linesClass: "split-line" });
-        gsap.set(heroTitle, { autoAlpha: 1 });
-        heroTl.from(split.words, {
-          yPercent: 110,
-          autoAlpha: 0,
-          duration: 0.7,
-          stagger: 0.04
+        split = new SplitText(heroTitle, {
+          type: "lines",
+          linesClass: "split-line",
+          mask: "lines"
         });
+        gsap.set(heroTitle, { autoAlpha: 1 });
+        heroTl.from(
+          split.lines,
+          {
+            yPercent: 120,
+            duration: 1.1,
+            ease: "expo.out",
+            stagger: 0.12
+          },
+          "-=0.25"
+        );
       } else if (heroTitle) {
-        heroTl.from(heroTitle, { y: 30, autoAlpha: 0, duration: 0.7 });
+        gsap.set(heroTitle, { autoAlpha: 1 });
+        heroTl.from(heroTitle, { y: 30, autoAlpha: 0, duration: 0.8 }, "-=0.2");
       }
 
       heroTl
-        .from(".hero__slogan", { y: 20, autoAlpha: 0 }, "-=0.4")
-        .from(".hero__lead", { y: 20, autoAlpha: 0 }, "-=0.35")
-        .from(".hero__actions", { y: 20, autoAlpha: 0 }, "-=0.35")
-        .from(".hero__audience .chip", { y: 16, autoAlpha: 0, stagger: 0.06 }, "-=0.3")
-        .from(".hero__media", { scale: 0.94, autoAlpha: 0, duration: 0.8 }, "-=0.6")
-        .from(".hero__float", { y: 20, autoAlpha: 0, stagger: 0.15 }, "-=0.4");
+        .from(".hero__lead", { y: 22, autoAlpha: 0, duration: 0.7 }, "-=0.6")
+        .from(".hero__actions", { y: 22, autoAlpha: 0, duration: 0.6 }, "-=0.45")
+        .from(".hero__audience .chip", { y: 16, autoAlpha: 0, stagger: 0.06, duration: 0.5 }, "-=0.35")
+        .from(".hero__media", { yPercent: 6, scale: 0.96, autoAlpha: 0, duration: 1 }, "-=0.85")
+        .from(".hero__float", { y: 20, autoAlpha: 0, stagger: 0.15, duration: 0.5 }, "-=0.5");
 
       /* ---- Floating elements (gentle loop) ---- */
       gsap.utils.toArray("[data-float]").forEach(function (el, i) {
@@ -268,6 +280,35 @@
           });
         }
       });
+
+      /* ---- Section headings: editorial line-mask reveal on scroll ---- */
+      var headingSplits = [];
+      if (window.SplitText) {
+        gsap.utils.toArray(".section-head h2").forEach(function (h) {
+          var s = new SplitText(h, { type: "lines", linesClass: "split-line", mask: "lines" });
+          headingSplits.push(s);
+          gsap.set(h, { autoAlpha: 1 });
+          gsap.from(s.lines, {
+            yPercent: 120,
+            duration: 1,
+            ease: "expo.out",
+            stagger: 0.1,
+            scrollTrigger: { trigger: h, start: "top 85%", once: true }
+          });
+        });
+      } else {
+        // Fallback: SplitText unavailable — reveal headings with a simple rise.
+        gsap.utils.toArray(".section-head h2").forEach(function (h) {
+          gsap.set(h, { autoAlpha: 1 });
+          gsap.from(h, {
+            y: 28,
+            autoAlpha: 0,
+            duration: 0.8,
+            ease: "power3.out",
+            scrollTrigger: { trigger: h, start: "top 85%", once: true }
+          });
+        });
+      }
 
       /* ---- Parallax on media (desktop heavier, mobile light) ---- */
       var parallaxAmount = c.isDesktop ? 60 : 24;
@@ -358,6 +399,9 @@
 
       return function cleanup() {
         if (split && split.revert) split.revert();
+        headingSplits.forEach(function (s) {
+          if (s && s.revert) s.revert();
+        });
       };
     }
   );
